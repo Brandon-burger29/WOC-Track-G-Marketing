@@ -76,6 +76,19 @@ This milestone also includes our WOC-specific governance and implementation plan
 
 [View Milestone 6](milestone-06/)
 
+
+## AI-Assisted Marketing Intelligence Prototype
+
+Our team developed a functional marketing analytics dashboard using AI-assisted coding and the original WOC marketing dataset.
+
+The prototype allows managers to filter marketing channels, compare advertising spend and revenue, evaluate Customer Acquisition Cost (CAC), and receive automated, data-driven marketing recommendations.
+
+- [Launch Interactive Dashboard](https://brandon-burger29.github.io/WOC-Track-G-Marketing/ai-prototype/)
+- [Prototype Source Files](./ai-prototype/)
+- [AI Development Prompt Log](./ai-prototype/PROMPT_LOG.md)
+
+The prototype demonstrates how WOC could use a centralized Marketing Information System to support more informed marketing decisions.
+
 ## Final Business Recommendation
 
 Based on our work throughout the semester, we believe WOC would benefit from bringing its marketing, customer, and sales information into one centralized system.
