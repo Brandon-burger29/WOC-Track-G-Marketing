@@ -1,37 +1,32 @@
-# Lab 10: AI Strategy and Outsourcing Decision
+# Milestone 6: Marketing Governance & Implementation
 
-## Project Overview
+## Lab 10 - AI Strategy and Outsourcing Decision
 
-This lab explored how artificial intelligence could improve business operations through an AI-powered product classification system.
+The original Track G project instructions listed Lab 11 - Enterprise Implementation and Change Management as the assignment for this milestone. However, Lab 11 was not available in our actual IS 3060 course modules. Due to this difference between the original project instructions and the assignments provided during the semester, our group decided to use Lab 10 - AI Strategy and Outsourcing Decision as a substitute.
 
 ## Project Artifact
 
-- Lab 10 Executive Proposal
-- Google Teachable Machine AI Prototype
-- Upwork Outsourcing Candidate Research
+- Original Lab 10 Executive Proposal
 
-## AI Prototype
+## Key Areas Covered
 
-The prototype was created using Google's Teachable Machine to identify three categories of sporting goods:
+This lab explored how businesses can evaluate and implement artificial intelligence while considering organizational needs, costs, and potential risks.
 
-- Snowboard Helmets
-- Snowboard Goggles
-- Snowboards
+Some of the main topics covered included:
 
-The model correctly identified a snowboard with 100% confidence and snowboard goggles with approximately 93% confidence during testing.
-
-## Outsourcing Analysis
-
-Two potential machine learning engineers were evaluated through Upwork.
-
-The estimated development cost for a 100-hour project ranged from $2,500 to $4,000.
-
-Our recommendation was to use a hybrid approach, keeping project management and business decisions internal while outsourcing specialized AI development.
-
-## Business Recommendation
-
-The proposal recommends starting with a smaller AI pilot before considering a full implementation. Additional testing, training data, integration, privacy controls, and human oversight would be necessary before deployment.
+- Identifying business opportunities for AI implementation
+- Developing and testing an AI proof of concept
+- Evaluating project staffing and technical requirements
+- Comparing outsourcing options and development costs
+- Responsible AI use, privacy, and human oversight
+- Making technology investment recommendations
 
 ## Connection to WOC
 
-Although this lab focused on Decathlon, the concepts of AI implementation, outsourcing, project costs, and responsible AI can also inform our recommendations for WOC's Marketing Information System.
+Although Lab 10 focused on Decathlon, many of the concepts can also be applied to our WOC consulting project.
+
+Our group can use these concepts when evaluating technology investments, considering implementation costs, managing customer information, and determining how AI could support WOC's marketing operations.
+
+## Business Value
+
+This milestone helped demonstrate the importance of evaluating technology investments before implementing them. Businesses need to consider not only the potential benefits of AI and information systems but also the costs, risks, resources, and organizational changes required for successful implementation.
