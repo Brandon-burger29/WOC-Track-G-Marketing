@@ -11,7 +11,7 @@ This presentation summarizes our team's findings and final recommendations for t
 ## Final Presentation Files
 
 - [View Final Presentation (PDF)](WOC%20Marketing%20Information%20Systems%20Engagement%20-%20Final%20Presentation%20%281%29.pdf)
-- [Download Final Presentation (PowerPoint)](WOC%20Marketing%20Information%20Systems%20Engagement%20-%20Final%20Presentation%281%29.pptx)
+- [Download Final Presentation (PowerPoint)](./WOC_Final_Presentation.pptx?raw=true)
 
 ## Prototype Demonstration
 
