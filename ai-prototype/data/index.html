@@ -1,1 +1,157 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WOC Marketing Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="brand">
+            <span class="brand-icon">W</span>
+            <div>
+                <h1>WOC <span>INTELLIGENCE</span></h1>
+                <p>MARKETING PERFORMANCE PLATFORM</p>
+            </div>
+        </div>
+
+        <div class="header-status">
+            <span class="status-dot"></span>
+            DATA ANALYTICS
+        </div>
+    </header>
+
+    <main class="dashboard">
+
+        <section class="welcome">
+            <div>
+                <p class="eyebrow">WASATCH OUTFITTERS COLLECTIVE</p>
+                <h2>Marketing Overview</h2>
+                <p>Track campaign performance and make smarter marketing decisions.</p>
+            </div>
+
+            <div class="filter-box">
+                <label for="channelFilter">MARKETING CHANNEL</label>
+                <select id="channelFilter">
+                    <option value="all">All Channels</option>
+                    <option value="Email Newsletter">Email Newsletter</option>
+                    <option value="Google Search">Google Search</option>
+                    <option value="Instagram Ads">Instagram Ads</option>
+                    <option value="Local Radio">Local Radio</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="metrics-grid">
+
+            <div class="metric-card">
+                <p>TOTAL AD SPEND</p>
+                <h3 id="totalSpend">$0</h3>
+                <span>Marketing investment</span>
+            </div>
+
+            <div class="metric-card">
+                <p>TOTAL REVENUE</p>
+                <h3 id="totalRevenue">$0</h3>
+                <span>Revenue generated</span>
+            </div>
+
+            <div class="metric-card">
+                <p>TOTAL CONVERSIONS</p>
+                <h3 id="totalConversions">0</h3>
+                <span>Recorded conversions</span>
+            </div>
+
+            <div class="metric-card highlight">
+                <p>AVERAGE CAC</p>
+                <h3 id="averageCAC">$0</h3>
+                <span>Spend per conversion</span>
+            </div>
+
+        </section>
+
+        <section class="charts-grid">
+
+            <div class="panel">
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">CHANNEL PERFORMANCE</p>
+                        <h3>Revenue by Marketing Channel</h3>
+                    </div>
+                </div>
+                <canvas id="revenueChart"></canvas>
+            </div>
+
+            <div class="panel">
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">ACQUISITION EFFICIENCY</p>
+                        <h3>Customer Acquisition Cost</h3>
+                    </div>
+                </div>
+                <canvas id="cacChart"></canvas>
+            </div>
+
+        </section>
+
+        <section class="panel campaign-panel">
+            <div class="panel-heading">
+                <div>
+                    <p class="eyebrow">CAMPAIGN ANALYTICS</p>
+                    <h3>Campaign Performance</h3>
+                </div>
+                <span class="live-label">LIVE DATA</span>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>CAMPAIGN</th>
+                            <th>CHANNEL</th>
+                            <th>SPEND</th>
+                            <th>CONVERSIONS</th>
+                            <th>REVENUE</th>
+                            <th>CAC</th>
+                        </tr>
+                    </thead>
+                    <tbody id="campaignTable">
+                        <tr>
+                            <td colspan="6">Loading campaign data...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="panel insights-panel">
+            <div class="panel-heading">
+                <div>
+                    <p class="eyebrow">DECISION SUPPORT</p>
+                    <h3>Marketing Intelligence Insights</h3>
+                </div>
+            </div>
+
+            <div id="insights">
+                <p>Analyzing marketing performance...</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>WOC MARKETING INTELLIGENCE | IS 3060 CONSULTING PROJECT</p>
+            <p>Wasatch Outfitters Collective</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
